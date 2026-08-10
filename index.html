@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Media Website</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #101114;
+      color: white;
+    }
+
+    header {
+      background: #181a20;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 1px solid #30333b;
+    }
+
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #aaa;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 25px 15px;
+    }
+
+    .welcome {
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    .welcome h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .welcome p {
+      color: #aaa;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #1b1e25;
+      border: 1px solid #30333b;
+      border-radius: 15px;
+      padding: 30px 15px;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      background: #242832;
+    }
+
+    .icon {
+      font-size: 45px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+    }
+
+    footer {
+      text-align: center;
+      color: #777;
+      padding: 30px 10px;
+      margin-top: 30px;
+    }
+
+    @media (min-width: 700px) {
+      .menu {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>📁 My Media</h1>
+    <p>میری تصاویر اور ویڈیوز</p>
+  </header>
+
+  <div class="container">
+
+    <section class="welcome">
+      <h2>خوش آمدید 👋</h2>
+      <p>یہاں آپ کی تمام تصاویر اور ویڈیوز محفوظ ہوں گی۔</p>
+    </section>
+
+    <div class="menu">
+
+      <div class="card">
+        <div class="icon">📸</div>
+        <h3>میری تصاویر</h3>
+      </div>
+
+      <div class="card">
+        <div class="icon">🎬</div>
+        <h3>میری ویڈیوز</h3>
+      </div>
+
+      <div class="card">
+        <div class="icon">📁</div>
+        <h3>Albums</h3>
+      </div>
+
+      <div class="card">
+        <div class="icon">⬆️</div>
+        <h3>Upload</h3>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 My Media Website
+  </footer>
+
+</body>
+  </html>
